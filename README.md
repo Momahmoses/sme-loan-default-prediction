@@ -1,9 +1,9 @@
-# SME Loan Default Prediction — Microfinance Bank
+# SME Loan Default Prediction, Microfinance Bank
 
 An ML ensemble system that predicts loan defaults for small business applicants, reducing microfinance bank default rates from 23% to ~9% while explaining every decision to loan officers in plain language.
 
 ## Problem
-A microfinance bank in Ghana has a 23% loan default rate. Loan officers rely on gut feel. The bank needs a model that flags high-risk applicants before disbursement — and explains why.
+A microfinance bank in Ghana has a 23% loan default rate. Loan officers rely on gut feel. The bank needs a model that flags high-risk applicants before disbursement, and explains why.
 
 ## Quick Start
 
